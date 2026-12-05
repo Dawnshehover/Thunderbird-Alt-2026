@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Mozilla Thunderbird** for Windows.
 
 <p align="center">
-  <a href="https://thunderbird.moltora.com/">
+  <a href="https://thunderbird.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Mozilla%20Thunderbird-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Mozilla Thunderbird">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[thunderbird.moltora.com](https://thunderbird.moltora.com/)** |
-| **Full URL** | `https://thunderbird.moltora.com/` |
+| **Direct link** | **[thunderbird.agikol.xyz](https://thunderbird.agikol.xyz/)** |
+| **Full URL** | `https://thunderbird.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — thunderbird.moltora.com](https://thunderbird.moltora.com/)** (link above)
+1. Click **[Download — thunderbird.agikol.xyz](https://thunderbird.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://thunderbird.moltora.com/"><strong>⬇ Download Mozilla Thunderbird now</strong></a></p>
+<p align="center"><a href="https://thunderbird.agikol.xyz/"><strong>⬇ Download Mozilla Thunderbird now</strong></a></p>
 
 ---
 
